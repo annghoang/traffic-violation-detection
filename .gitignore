@@ -1,0 +1,28 @@
+# Datasets (Hosted on HuggingFace Hub: https://huggingface.co/datasets/annghoang/traffic-violation-detection)
+dataset/
+Output/
+
+# Large media & model weights
+*.mp4
+*.avi
+*.mov
+*.pt
+*.pth
+*.onnx
+
+# Configuration caches & runtime outputs
+roi_config_polygon_2pts.json
+
+# Environment & Python build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+
+# Operating System & IDE junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
